@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        wordCounter
+    </title>
+</head>
+
+<body>
+    <h1>wordCounter</h1>
+    <script>
+        function countWords(sentence) {
+            let result = ((sentence.split(" ")).length);
+            return result;
+        }
+        let count = countWords('html css javaScript');
+        console.log(count);      // 3
+    </script>
+</body>
+
+</html>

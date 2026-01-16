@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>productinfo</title>
+</head>
+
+<body>
+  <h1>productinfo</h1>
+  <script>
+    function createProduct(name, price, inStock) {
+      return {
+        name: name,
+        price: price,
+        inStock: inStock,
+        display: `₹${price}`,
+        status: inStock === true ? 'Available' :
+          'Out of Stock',
+      };
+    }
+    console.log(createProduct("Laptop", 50000, true));
+    console.log(createProduct("Mouse", 500, false));
+
+
+  </script>
+</body>
+
+</html>
