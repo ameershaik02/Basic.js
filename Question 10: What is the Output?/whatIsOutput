@@ -1,0 +1,24 @@
+const user = {
+name: "Alice",
+age: 20
+};
+const age = 25;
+console.log(user.name);
+console.log(user.age);
+console.log(age);
+user.age = 21;
+console.log(user.age);
+const isAdult = user.age >= 18 ? "Yes" : "No";
+console.log(isAdult);
+
+
+
+/* Answers :
+
+Line 1:'Alice';
+Line 2:20;
+Line 3:25;
+Line 4:21;
+Line 5:Yes;
+
+*/
