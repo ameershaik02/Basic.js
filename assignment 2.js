@@ -41,7 +41,7 @@ function getPassedStudents(students) {
 
 // Question 3: Search by Email
 function findUserByEmail(users, email) {
-    let user = users.filter(user => user.email === email);
+    let user = users.find(user => user.email === email);
     return user || null;
     // }
     // // test
